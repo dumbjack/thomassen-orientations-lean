@@ -1,0 +1,133 @@
+{
+  "round": 12,
+  "task_id": "THM-300",
+  "title": "Final integration of Theorem 1.2 (unconditional) and Theorem 1.6 (d >= 3, t >= 2)",
+  "verified_at_utc": "2026-12-17T15:15:34Z",
+  "lean_version": "4.36.0",
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "leanchecker_policy": "DISABLED_BY_USER_INSTRUCTION",
+  "verification_method": [
+    "lean -o compilation to .olean",
+    "standalone lean --stdin universe-polymorphic type match against Targets.Thomassen.Theorem1_2",
+    "#print axioms inspection",
+    "static regex scan across Targets.lean and all Workspaces/lean_src/*.lean"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "targets_integrity": {
+    "root_file": "Targets.lean",
+    "workspace_file": "Workspaces/lean_src/Targets.lean",
+    "diff_empty": true,
+    "sha256": "721128bcb5533a2ec33eb81268fbc874114a199f91d3acdd43125eea68f66cc5",
+    "modified": false
+  },
+  "static_scan": {
+    "primary_pattern": "\\b(sorry|admit|sorryAx|unsafe|implemented_by|native_decide)\\b|^axiom ",
+    "primary_result": "CLEAN (0 hits across Targets.lean and 40 files in Workspaces/lean_src/)",
+    "extended_pattern": "^\\s*(opaque |axiom |constant |partial |unsafe )|@\\[.*extern|@\\[.*implemented_by|debug_assert|lcProof|ofReduceBool|ofNatAxiom|trustCompiler",
+    "extended_result": "CLEAN (1 non-code hit: English word 'partial' inside a doc comment at RobbinsTheorem.lean:30)"
+  },
+  "workspace_counts": {
+    "lean_src_files": 40,
+    "lean_build_oleans": 39,
+    "uncompiled_script_only": [
+      "IntegrationAudit.lean"
+    ],
+    "total_lines_lean_src": 11936
+  },
+  "collision_fixes_before_integration": [
+    {
+      "module": "Workspaces/lean_src/HennebergOneExtension.lean",
+      "change": "Changed `rigidityRow_eq_zero_of_notMem` to `private lemma` to resolve name collision across imported modules; recompiled cleanly.",
+      "sha256": "8fc4ff7180e877b3c62dd9b6a2579754d38bba38472bdfe5cebaa55938004264",
+      "olean_bytes": 1324872
+    },
+    {
+      "module": "Workspaces/lean_src/RobbinsTheorem.lean",
+      "change": "Renamed `IsDirPath` to `IsChainPath` to resolve name collision across imported modules; recompiled cleanly.",
+      "sha256": "edb604161b2435cc5aff537b31683fd43905bad4bb3495b5a24444bade841881",
+      "olean_bytes": 928032
+    }
+  ],
+  "final_module": {
+    "path": "Workspaces/lean_src/Theorem1_2_Final.lean",
+    "olean_path": "Workspaces/lean_build/Theorem1_2_Final.olean",
+    "sha256": "2fc5b467e1704315928f506b22e907dcb543cda43f6bb53c3f3161205498216f",
+    "lines": 799,
+    "olean_bytes": 1683040,
+    "compile_exit": 0,
+    "compile_errors": 0,
+    "compile_warnings": 22,
+    "compile_warnings_note": "Deprecation/linter hints only (if_pos/if_neg/dif_pos/dif_neg, ENat.coe_ne_top, Set.mem_diff, unnecessarySimpa, unusedSimpArgs).",
+    "public_defs": 1,
+    "public_theorems": 3,
+    "private_lemmas": 17,
+    "direct_imports": [
+      "BalancedOrientation",
+      "CompletePacking",
+      "RigidityMatrixSparsity",
+      "HennebergZeroExtension",
+      "HennebergOneExtension",
+      "GenericRigidityMatroid",
+      "FiniteMatroidUnion",
+      "RobbinsTheorem",
+      "RandomLayerConstruction",
+      "Claim33AndPackingAssembly"
+    ]
+  },
+  "verified_declarations": [
+    {
+      "name": "Thomassen.rigidityPackingSystem",
+      "kind": "noncomputable def",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axioms_subset_allowed": true
+    },
+    {
+      "name": "Thomassen.theorem16_rigidity_packing",
+      "kind": "theorem",
+      "scope": "All d >= 3, t >= 2; returns t pairwise edge-disjoint spanning subgraphs each satisfying IsGenericRigidityIndep d and HasSparseRankSize (tight edge count d*|V| - (d+1).choose 2).",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axioms_subset_allowed": true
+    },
+    {
+      "name": "Thomassen.sparsePacking_of_connected",
+      "kind": "theorem",
+      "scope": "All d >= 3 (t = 2 specialization).",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axioms_subset_allowed": true
+    },
+    {
+      "name": "Thomassen.theorem1_2_unconditional",
+      "kind": "theorem",
+      "type": "∀ {V : Type u} [Fintype V] (G : SimpleGraph V) (k : ℕ), Thomassen.Theorem1_2 G k",
+      "targets_type_match_exit": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "axioms_subset_allowed": true
+    }
+  ],
+  "not_yet_included": [
+    "Standalone Theorem 1.6 boundary cases d in {1, 2} and t = 1 (not required for Theorem 1.2).",
+    "Phase-2 Theorem 1.8 (edge-disjoint d-rigid spanning subgraph plus spanning tree; Kriesell conjecture)."
+  ],
+  "status": "VERIFIED_LOCAL"
+}

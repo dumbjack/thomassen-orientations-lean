@@ -1,0 +1,148 @@
+name = "thomassen_orientations"
+version = "0.1.0"
+defaultTargets = ["Theorem1_2_Final"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "BalancedOrientation"
+srcDir = "src"
+
+[[lean_lib]]
+name = "BernoulliHoeffding"
+srcDir = "src"
+
+[[lean_lib]]
+name = "BernoulliQ"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Claim33AndPackingAssembly"
+srcDir = "src"
+
+[[lean_lib]]
+name = "CompletePacking"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Counting"
+srcDir = "src"
+
+[[lean_lib]]
+name = "DoubleOrientation"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Elimination"
+srcDir = "src"
+
+[[lean_lib]]
+name = "FiniteMatroidUnion"
+srcDir = "src"
+
+[[lean_lib]]
+name = "GenericRigidityMatroid"
+srcDir = "src"
+
+[[lean_lib]]
+name = "GraphNeighborBridge"
+srcDir = "src"
+
+[[lean_lib]]
+name = "HallKernel"
+srcDir = "src"
+
+[[lean_lib]]
+name = "HennebergOneExtension"
+srcDir = "src"
+
+[[lean_lib]]
+name = "HennebergZeroExtension"
+srcDir = "src"
+
+[[lean_lib]]
+name = "HistoryMeasureBridge"
+srcDir = "src"
+
+[[lean_lib]]
+name = "InNeighbor"
+srcDir = "src"
+
+[[lean_lib]]
+name = "InducedOrder"
+srcDir = "src"
+
+[[lean_lib]]
+name = "InducedOrderBridge"
+srcDir = "src"
+
+[[lean_lib]]
+name = "MainReduction"
+srcDir = "src"
+
+[[lean_lib]]
+name = "MatroidElimination"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Orientation"
+srcDir = "src"
+
+[[lean_lib]]
+name = "OutsideUContribution"
+srcDir = "src"
+
+[[lean_lib]]
+name = "PackingInduction"
+srcDir = "src"
+
+[[lean_lib]]
+name = "ParameterBounds"
+srcDir = "src"
+
+[[lean_lib]]
+name = "QConditionalAverage"
+srcDir = "src"
+
+[[lean_lib]]
+name = "RandomLayerConstruction"
+srcDir = "src"
+
+[[lean_lib]]
+name = "RankCounting"
+srcDir = "src"
+
+[[lean_lib]]
+name = "ResidualHistory"
+srcDir = "src"
+
+[[lean_lib]]
+name = "RigidityBase"
+srcDir = "src"
+
+[[lean_lib]]
+name = "RigidityMatrixSparsity"
+srcDir = "src"
+
+[[lean_lib]]
+name = "RobbinsTheorem"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Sparse"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Targets"
+srcDir = "src"
+
+[[lean_lib]]
+name = "Theorem1_2_Final"
+srcDir = "src"
+
+[[lean_lib]]
+name = "UniformFiniteBridge"
+srcDir = "src"
