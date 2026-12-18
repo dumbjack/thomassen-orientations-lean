@@ -1,5 +1,7 @@
 # `thomassen-orientations-lean`
 
+> To the best of our knowledge as of December 18, 2026, this is the **first publicly available Lean 4 formalization** of Theorem 1.2 of Garamvölgyi, Jordán, Király and Villányi on k-strong orientations of 320k²-connected graphs.
+
 Unconditional Lean 4 formalization of **Theorem 1.2** (and **Theorem 1.6** for all $d \ge 3, t \ge 2$) of:
 
 > Dániel Garamvölgyi, Tibor Jordán, Csaba Király, and Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi, 13 (2025), e11. DOI: `10.1017/fmp.2025.4`, arXiv: [`2401.12670v3`](https://arxiv.org/abs/2401.12670v3).
