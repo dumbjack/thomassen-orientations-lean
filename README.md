@@ -6,7 +6,13 @@ Unconditional Lean 4 formalization of **Theorem 1.2** (and **Theorem 1.6** for a
 
 > Dániel Garamvölgyi, Tibor Jordán, Csaba Király, and Soma Villányi, *Highly connected orientations from edge-disjoint rigid subgraphs*, Forum of Mathematics, Pi, 13 (2025), e11. DOI: `10.1017/fmp.2025.4`, arXiv: [`2401.12670v3`](https://arxiv.org/abs/2401.12670v3).
 
-Formalization credited to **Hong Haomiao**. The proof development was AI-generated, with Lean 4 and Mathlib used for checking. Licensed under **Apache-2.0**.
+**Human-directed project · AI-generated Lean proofs**
+
+Hong Haomiao (洪浩淼, [@dumbjack](https://github.com/dumbjack)) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget.
+
+AI agents generated the Lean proofs for Theorems 1.2 and 1.6 of Garamvölgyi, Jordán, Király and Villányi in the ranges stated above. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof.
+
+Licensed under **Apache-2.0**.
 
 ## Main Declarations
 
